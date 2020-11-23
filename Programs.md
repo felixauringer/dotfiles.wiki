@@ -1,0 +1,154 @@
+# Programs
+
+## Base packages
+
+- `base`
+- `linux`
+- `linux-firmware`
+- `vim`
+- `base-devel`
+- `man-db`
+- `man-pages`
+- `texinfo`
+- `lvm2`
+- `efibootmgr`
+- `grub`
+- `git`
+- `openssh`
+- `wget`
+
+## File system
+
+- `ranger`
+- `gvfs`
+- `thunar`
+- `tumbler`
+- `davfs2`
+- `sshfs`
+
+## Basic applications 1
+
+- `termite`
+- `firefox`
+- `htop`
+- AUR: `visual-studio-code-bin`
+- `texlive-core`
+- `texlive-science`
+- [`yay`](https://github.com/Jguer/yay#installation)
+
+## Basic applications 2
+
+- `okular`
+- `chromium`
+- `libreoffice-fresh`
+- `gimp`
+- `zip`
+- `unzip`
+- `vlc`
+- `sxiv`
+- `usbutils`
+- `pciutils`
+- `steam`
+- `pdftk`
+- AUR: `google-calendar-nativefier-dark`
+- AUR: `spotify`
+- AUR: `bitwarden`
+- AUR: `drawio-desktop`
+
+## Networking
+
+- `networkmanager`
+- `nm-connection-editor`
+- `wireguard-tools`
+- `ldns`
+- `blueman`
+
+## Communication
+
+- `thunderbird`
+- `element-desktop`
+- `telegram-desktop`
+- `signal-desktop`
+- `discord`
+- `mumble`
+- `teamspeak3`
+- AUR: `whatsapp-nativefier-dark`
+- AUR: `slack-desktop`
+
+## Development
+
+- `meld`
+- `python`
+- `python-pip`
+
+## Desktop Environment
+
+### Wayland
+
+- `sway`
+- `wayland`
+- `bemenu`
+- `waybar`
+- `xorg-server-xwayland`
+- `qt5-wayland`
+- `grim`
+- `slurp`
+- `wl-clipboard`
+- `swayidle`
+- `swaylock`
+- AUR: `swappy`
+
+### Xorg
+
+- `xorg-server`
+- `xorg-xinit`
+- `i3-wm`
+- `i3status`
+- `xorg-xrandr`
+- `dmenu`
+- `arandr`
+
+### Customization
+
+- `lxappearance`
+- `qt5ct`
+- `neofetch`
+- `arc-solid-gtk-theme`
+- `oxygen`
+- `zsh`
+- AUR: `ttf-meslo-nerd-font-powerlevel10k`
+
+### Applets
+
+- `network-manager-applet`
+- `blueman-applet`
+
+### Notifications
+
+- `libnotify`
+- `dunst`
+
+### Audio
+
+- `pulseaudio`
+- `pavucontrol`
+- `pulseaudio-alsa`
+
+## Virtualization
+
+- `qemu`
+- `virtualbox`
+- `virtualbox-host-modules-arch`
+- `virtualbox-guest-iso`
+- AUR: `virtualbox-ext-oracle`
+
+## Security
+
+- `nmap`
+- `wireshark-qt`
+- `hashcat`
+- `cuda`
+- `opencl-nvidia`
+- `john`
+- `nftables`
+- `openbsd-netcat`
