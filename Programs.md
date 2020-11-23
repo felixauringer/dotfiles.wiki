@@ -84,6 +84,7 @@
 - `meld`
 - `python`
 - `python-pip`
+- AUR: `rubymine`
 
 ## Desktop Environment
 
