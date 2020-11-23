@@ -167,7 +167,7 @@ A list of all other config files that I edited is in `./other_configs`.
 
 - install [Oh My Zsh](https://ohmyz.sh/#install) with `sh -c "$(wget https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O -)"`
 - move to correct installation directory: `mv ~/.oh-my-zsh ~/.cloned/oh-my-zsh`
-- install powerlevel10k theme: `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git $HOME/.cloned/oh-my-zsh/custom/themes/powerlevel10k`
+- install [powerlevel10k](https://github.com/romkatv/powerlevel10k#oh-my-zsh) theme: `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git $HOME/.cloned/oh-my-zsh/custom/themes/powerlevel10k`
 - install font: `yay -S ttf-meslo-nerd-font-powerlevel10k`
-- download icons: `git clone https://github.com/horst3180/arc-icon-theme --depth 1 $HOME/.cloned`
+- download [Arc icon theme](https://github.com/horst3180/arc-icon-theme#installation): `git clone https://github.com/horst3180/arc-icon-theme --depth 1 $HOME/.cloned`
 - move icons to expected location: `mkdir -p $HOME/.icons && cp -r $HOME/.cloned/arc-icon-theme/Arc $HOME/.icons`
