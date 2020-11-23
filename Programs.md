@@ -61,6 +61,7 @@
 ## Networking
 
 - `networkmanager`
+- `network-manager-applet`
 - `nm-connection-editor`
 - `wireguard-tools`
 - `ldns`
@@ -120,11 +121,9 @@
 - `oxygen`
 - `zsh`
 - AUR: `ttf-meslo-nerd-font-powerlevel10k`
-
-### Applets
-
-- `network-manager-applet`
-- `blueman-applet`
+- [Oh My Zsh](https://ohmyz.sh/#install)
+- [powerlevel10k](https://github.com/romkatv/powerlevel10k#oh-my-zsh)
+- [Arc icon theme](https://github.com/horst3180/arc-icon-theme#installation)
 
 ### Notifications
 
