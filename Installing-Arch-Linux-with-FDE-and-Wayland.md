@@ -146,7 +146,7 @@
   - uncomment `%wheel ALL=(ALL) ALL`
 - logout from root and continue as user
 
-### AUR
+### [AUR](https://github.com/Jguer/yay)
 
 - `mkdir .cloned`
 - `cd .cloned`
@@ -154,7 +154,7 @@
 - `cd yay`
 - `makepkg -si`
 
-## Config files
+### Config files
 
 Most of my config files in the home directory are in my github dotfiles repository.
 A list of all other config files that I edited is in `./other_configs`.
@@ -162,3 +162,12 @@ A list of all other config files that I edited is in `./other_configs`.
 - get ssh keys to new machine
 - `git clone --bare git@github.com:felixauringer/dotfiles.git $HOME/.dotfiles`
 - `git --git-dir=$HOME/.dotfiles --work-tree=$HOME checkout`
+
+### Setup shell and Icons
+
+- install [Oh My Zsh](https://ohmyz.sh/#install) with `sh -c "$(wget https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O -)"`
+- move to correct installation directory: `mv ~/.oh-my-zsh ~/.cloned/oh-my-zsh`
+- install powerlevel10k theme: `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git $HOME/.cloned/oh-my-zsh/custom/themes/powerlevel10k`
+- install font: `yay -S ttf-meslo-nerd-font-powerlevel10k`
+- download icons: `git clone https://github.com/horst3180/arc-icon-theme --depth 1 $HOME/.cloned`
+- move icons to expected location: `mkdir -p $HOME/.icons && cp -r $HOME/.cloned/arc-icon-theme/Arc $HOME/.icons`
