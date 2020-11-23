@@ -50,6 +50,9 @@
 - `pciutils`
 - `steam`
 - `pdftk`
+- `xournalpp`
+- `light`
+- `lsof`
 - AUR: `google-calendar-nativefier-dark`
 - AUR: `spotify`
 - AUR: `bitwarden`
