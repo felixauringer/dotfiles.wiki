@@ -57,6 +57,7 @@
 - AUR: `spotify`
 - AUR: `bitwarden`
 - AUR: `drawio-desktop`
+- `steam` (uncomment the line `[multilib]` and the following in `/etc/pacman.conf` for the needed 32 bit packages)
 
 ## Networking
 
