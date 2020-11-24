@@ -62,6 +62,7 @@
   - uncomment `en_US.UTF-8 UTF-8`
 - generate locales: `locale-gen`
 - set `LANG` variable: `echo "LANG=en_US.UTF-8" > /etc/locale.conf`
+- use NTP: `timedatectl set-ntp true`
 
 ### Networking
 
