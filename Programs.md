@@ -78,6 +78,7 @@
 - `teamspeak3`
 - AUR: `whatsapp-nativefier-dark`
 - AUR: `slack-desktop`
+- AUR: `mattermost-desktop`
 
 ## Development
 
