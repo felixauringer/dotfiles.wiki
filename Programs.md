@@ -40,6 +40,7 @@
 
 - `okular`
 - `chromium`
+- `borg` (optional `python-llfuse` for mounting support)
 - `libreoffice-fresh`
 - `gimp`
 - `zip`
