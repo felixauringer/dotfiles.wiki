@@ -105,6 +105,7 @@
 - `swayidle`
 - `swaylock`
 - AUR: `swappy`
+- AUR: `wdisplays`
 
 ### Xorg
 
