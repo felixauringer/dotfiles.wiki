@@ -68,6 +68,8 @@
 - `wireguard-tools`
 - `ldns`
 - `blueman`
+- `openvpn`
+- `networkmanager-openvpn`
 
 ## Communication
 
