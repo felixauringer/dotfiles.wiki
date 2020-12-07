@@ -46,6 +46,7 @@
 - `sxiv`
 - `usbutils`
 - `pciutils`
+- `lshw`
 - `light`
 - `lsof`
 - AUR: `google-calendar-nativefier-dark`
@@ -150,6 +151,7 @@
 
 - `qemu`
 - `virtualbox`
+- `vagrant`
 - `virtualbox-host-modules-arch`
 - `virtualbox-guest-iso`
 - AUR: `virtualbox-ext-oracle`
