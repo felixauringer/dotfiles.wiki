@@ -32,8 +32,6 @@
 - `firefox`
 - `htop`
 - AUR: `visual-studio-code-bin`
-- `texlive-core`
-- `texlive-science`
 - [`yay`](https://github.com/Jguer/yay#installation)
 
 ## Basic applications 2
@@ -41,7 +39,6 @@
 - `okular`
 - `chromium`
 - `borg` (optional `python-llfuse` for mounting support)
-- `libreoffice-fresh`
 - `gimp`
 - `zip`
 - `unzip`
@@ -49,9 +46,6 @@
 - `sxiv`
 - `usbutils`
 - `pciutils`
-- `steam`
-- `pdftk`
-- `xournalpp`
 - `light`
 - `lsof`
 - AUR: `google-calendar-nativefier-dark`
@@ -59,6 +53,15 @@
 - AUR: `bitwarden`
 - AUR: `drawio-desktop`
 - `steam` (uncomment the line `[multilib]` and the following in `/etc/pacman.conf` for the needed 32 bit packages)
+
+## Document editing
+
+- `pandoc`
+- `pdftk`
+- `xournalpp`
+- `libreoffice-fresh`
+- `texlive-core`
+- `texlive-science`
 
 ## Networking
 
